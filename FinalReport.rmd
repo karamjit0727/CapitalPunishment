@@ -50,6 +50,14 @@ So we will be using categorical-categorical helper file.
 
 ### Graphical Descriptive Results
 
+```{r}
+barchartGC(~race + cappun,data=mydata)
+barchartGC(~race + cappun,data=mydata, type="percent")
+
+```
+
+These graphs suggest that among white people, a majority of them are in favor of capitol punishment, considering they have the highest "favor" percentage at nearly 60%. After that, it's all other races, which are more split because only around 55% of them are in favor. And then black people oppose capitol punishment, just under 60% of them oppose it.
+
 <!--Graphical results here.  Make sure to show your code.  Provide appropriate labels for axes, giving units if possible, and provide a good title for the graph, too.  Use the graphical results to describe the patterns if any that exist in the data as focused toward the research question. Bottom line is to explain the features of the graph that are relevant to conforming or departing to what is expected by your null hypothesis !-->
 
 
