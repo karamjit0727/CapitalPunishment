@@ -100,4 +100,13 @@ The fisherXY test shows that each race has a difference in favoring/opposing cap
 
 # Discussion and Conclusion
 
+Since each of our p-values are under 0.05, we reject the null hypothesis. So to answer: Is attitude toward capitol punishment independent of race? There is a relationship between race and capitol punishment, they are not independent of each other.
+
+Our graphical summary showed a trend, white people were mostly in favor of capitol punishment, black people mostly opposed it, and other races leaned toward favoring capitol punishment.
+
+Our numerical summary gave us the numbers.
+White people predominately are for capitol punishment, with 65.10% of them in favor. Black people are mostly against capitol punishment, with 57.37% of them opposing. And other races leaned slightly towards favoring capitol punishment, with 55.2% of them in favor.
+
+
+
 <!--Discussion and conclusion here.  If you found a relationship be sure to consider whether the relationship occurs because one of the variavbles causes the other, or whether they perhasps are related for some other reason.  Watch the chapter 6 videos from the GeorgeTown videos collection.!-->
