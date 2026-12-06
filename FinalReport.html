@@ -399,6 +399,28 @@ oppose it.</p>
 <div id="numerical-descriptive-results" class="section level3">
 <h3>Numerical Descriptive Results</h3>
 <!--Numerical results go here. Use the numerical results to describe the patterns if any that exist in the data as focused toward the research question!-->
+<pre class="r"><code>table1 &lt;- xtabs(~race + cappun, data=mydata)
+rowPerc(table1)</code></pre>
+<pre><code>##        cappun
+## race     favor oppose  Total
+##   white  65.10  34.90 100.00
+##   black  42.63  57.37 100.00
+##   other  55.20  44.80 100.00</code></pre>
+<pre class="r"><code>colPerc(table1)</code></pre>
+<pre><code>##        cappun
+## race     favor oppose
+##   white  79.80  65.38
+##   black  11.72  24.11
+##   other   8.47  10.51
+##   Total 100.00 100.00</code></pre>
+<p>Support for capital punishment differs by race in this sample. 65.10%
+of white respondents favor it, compared with 55.20% of respondents in
+the other category and 42.63% of black respondents. Black respondents
+are the only group in which a majority oppose capital punishment
+(57.37%). The bottom block shows that of those who favor capitol
+punishment, 79.80% are white, 11.72% are black, and 8.47% are other. And
+of those who oppose capitol punishment, 65.38% are white, 24.11% are
+black, and 10.51% are other.</p>
 </div>
 </div>
 <div id="now-with-more-data" class="section level2">
@@ -406,6 +428,76 @@ oppose it.</p>
 </div>
 <div id="inferential-results" class="section level2">
 <h2>Inferential Results</h2>
+<pre class="r"><code>fisherXY(mydata$race,mydata$cappun, confL=0.05)</code></pre>
+<pre><code>## 
+## contingency table:
+##        y
+## x       favor oppose
+##   white  1300    697
+##   black   191    257
+##   other   138    112
+## 
+## ***All 2X2 tests****
+## 
+## [1] &quot;white&quot; &quot;black&quot;
+## [1] &quot;favor&quot;  &quot;oppose&quot;
+##        y
+## x       favor oppose
+##   white  1300    697
+##   black   191    257
+## 
+##  Fisher&#39;s Exact Test for Count Data
+## 
+## data:  fTempTable
+## p-value &lt; 2.2e-16
+## alternative hypothesis: true odds ratio is not equal to 1
+## 5 percent confidence interval:
+##  2.477294 2.539321
+## sample estimates:
+## odds ratio 
+##   2.508637 
+## 
+## 
+## [1] &quot;white&quot; &quot;other&quot;
+## [1] &quot;favor&quot;  &quot;oppose&quot;
+##        y
+## x       favor oppose
+##   white  1300    697
+##   other   138    112
+## 
+##  Fisher&#39;s Exact Test for Count Data
+## 
+## data:  fTempTable
+## p-value = 0.002607
+## alternative hypothesis: true odds ratio is not equal to 1
+## 5 percent confidence interval:
+##  1.48728 1.54076
+## sample estimates:
+## odds ratio 
+##   1.513507 
+## 
+## 
+## [1] &quot;black&quot; &quot;other&quot;
+## [1] &quot;favor&quot;  &quot;oppose&quot;
+##        y
+## x       favor oppose
+##   black   191    257
+##   other   138    112
+## 
+##  Fisher&#39;s Exact Test for Count Data
+## 
+## data:  fTempTable
+## p-value = 0.001564
+## alternative hypothesis: true odds ratio is not equal to 1
+## 5 percent confidence interval:
+##  0.5902965 0.6175220
+## sample estimates:
+## odds ratio 
+##  0.6036291</code></pre>
+<p>The fisherXY test shows that each race has a difference in
+favoring/opposing capitol punishment, as each of their P values are
+below 0.05. They also have different odds ratios, so their race has a
+connection to their view on capitol punishment.</p>
 <!--State hypothesis clearly.  Make sure your discussion of the inferential test covers all the aspects that the test output produces, such as test statistic, p-value etc.  Make a decision about the null hypothesis, explain the assumptions on which the selected test/procedure was based, and why the chosen procedure satisfys the assumptions and is appropriate to answer the research question!-->
 <p>`</p>
 </div>
